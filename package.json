@@ -24,5 +24,9 @@
         "@types/audioworklet": "^0.0.87",
         "codemirror": "^6.0.2",
         "feather-icons": "^4.29.2"
+    },
+    "allowScripts": {
+        "core-js@3.49.0": true,
+        "esbuild@0.28.1": true
     }
 }
